@@ -3,11 +3,11 @@
 <a href="https://www.tiktok.com/@nill_cybersecurity"><img src="https://img.shields.io/badge/-TikTok-000000?&style=for-the-badge&logo=tiktok&logoColor=white" /></a>
 <a href="https://t.me/+uEZgarXa--AwNDk0"><img src="https://img.shields.io/badge/-Telegram-26A5E4?&style=for-the-badge&logo=telegram&logoColor=white" /></a>
 
-I am a **Cybersecurity Researcher,** am  very passionate about discovering vulnerabilities and protecting systems from cyber threats.I helps organizations identify risks, strengthen their defenses, and secure their infrastructure from malicious attacks.
+I am a **Cybersecurity Researcher (penetration tester and educator),** am  very passionate about discovering vulnerabilities before attackers do and protecting systems from cyber threats.I helps organizations identify risks, strengthen their defenses, and secure their infrastructure from malicious attacks.
 
-## Objective
+## my mission
 
-As a cybersecurity researcher, my main driving force and mission is to make technology safer to use by everybody (Individual or Organisation ) and to be always ahead and outsmart bad actors.
+As a cybersecurity researcher, my mission is to make technology safer to use by everybody (Individual or Organization ) and to be always ahead to outsmart bad actors and to help contribute to the cybersecurity community by sharing what I have learnt along the way.
 
 ## Skills
 

@@ -11,16 +11,9 @@ As a cybersecurity researcher, my mission is to make technology safer to use by 
 
 ## Skills
 
-| Skill                                      | Associated Certification |
-|--------------------------------------------|---------------------------|
-| Security Fundamentals & Risk Management    | Google Cybersecurity Certificate |
-| Threat Identification & Analysis           | Google Cybersecurity Certificate |
-| Network Security                            | Google Cybersecurity Certificate |
-| SIEM & Security Monitoring                 | Google Cybersecurity Certificate |
-| Incident Response                          | Google Cybersecurity Certificate |
-| Linux & SQL for Cybersecurity              | Google Cybersecurity Certificate |
-| Python for Cybersecurity                   | Google Cybersecurity Certificate |
-| Vulnerability Management                   | Google Cybersecurity Certificate |
+1. Website  penetration testing
+2. API penetration testing
+3. 
 
 ## **Tools**
 
@@ -40,40 +33,18 @@ As a cybersecurity researcher, my mission is to make technology safer to use by 
 
 <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
 <img src="https://img.shields.io/badge/-Nmap-4682B4?&style=for-the-badge&logo=Nmap&logoColor=white" />
-<img src="https://img.shields.io/badge/-Zeek-777BB4?&style=for-the-badge&logo=Zeek&logoColor=white" />
 <img src="https://img.shields.io/badge/-Suricata-EF3B2D?&style=for-the-badge&logo=Suricata&logoColor=white" />
 
 </div>
 
-<!--### **Offensive Security**
+### **Offensive Security**
 
 <div>
 
 <img src="https://img.shields.io/badge/-Burp%20Suite-FF6633?&style=for-the-badge&logo=Burp%20Suite&logoColor=white" />
-<img src="https://img.shields.io/badge/-Metasploit-2596CD?&style=for-the-badge&logo=Metasploit&logoColor=white" />
+<!--<img src="https://img.shields.io/badge/-Metasploit-2596CD?&style=for-the-badge&logo=Metasploit&logoColor=white" />
 <img src="https://img.shields.io/badge/-Gobuster-000000?&style=for-the-badge&logo=linux&logoColor=white" />
-<img src="https://img.shields.io/badge/-Nikto-000000?&style=for-the-badge&logo=linux&logoColor=white" />
-
-</div>-->
-
-### **Defensive Security**
-
-<div>
-
-<img src="https://img.shields.io/badge/-Microsoft%20Sentinel-0078D4?&style=for-the-badge&logo=Microsoft&logoColor=white" />
-<img src="https://img.shields.io/badge/-Microsoft%20Defender-00A4EF?&style=for-the-badge&logo=Microsoft&logoColor=white" />
-<img src="https://img.shields.io/badge/-Elastic-005571?&style=for-the-badge&logo=Elastic&logoColor=white" />
-<img src="https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=Splunk&logoColor=white" />
-
-</div>
-
-### **Digital Forensics & Incident Response**
-
-<div>
-
-<img src="https://img.shields.io/badge/-Autopsy-4B275F?&style=for-the-badge&logo=Autopsy&logoColor=white" />
-<img src="https://img.shields.io/badge/-Volatility-5C2D91?&style=for-the-badge&logo=linux&logoColor=white" />
-<img src="https://img.shields.io/badge/-Velociraptor-4B275F?&style=for-the-badge&logo=Velociraptor&logoColor=white" />
+<img src="https://img.shields.io/badge/-Nikto-000000?&style=for-the-badge&logo=linux&logoColor=white" />-->
 
 </div>
 
@@ -83,7 +54,7 @@ As a cybersecurity researcher, my mission is to make technology safer to use by 
 
 <img src="https://img.shields.io/badge/-Kali%20Linux-557C94?&style=for-the-badge&logo=kalilinux&logoColor=white" />
 <img src="https://img.shields.io/badge/-Linux-FCC624?&style=for-the-badge&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/-Docker-2496ED?&style=for-the-badge&logo=docker&logoColor=white" />
+<!--<img src="https://img.shields.io/badge/-Docker-2496ED?&style=for-the-badge&logo=docker&logoColor=white" />-->
 
 </div>
 
@@ -96,7 +67,7 @@ As a cybersecurity researcher, my mission is to make technology safer to use by 
 
 **Google Cybersecurity Professional Certificate**  
 *Google | Coursera*  
-[View Certificate](https://coursera.org/share/b28fe532383c2e2082248a95f92ff96c)
+![View Certificate](https://coursera.org/share/b28fe532383c2e2082248a95f92ff96c)
 
 <!--## Projects-->
 
